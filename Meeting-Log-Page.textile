@@ -21,3 +21,20 @@ Start Time: 4:00 pm
 We ended the meeting by discussing the submission of assignment 1 and when we would meet next.
 
 End Time: 5:00 pm
+
+
+
+
+**Team Meeting 10/17/2024**
+**When**: Thursday October 17th, 2024
+**Purpose**: Meeting to complete project deliverable two. (Software Requirements)
+**Attendees**: (Full Team) Mason West, Samantha Adorno, Nick Heyer, Rahul Nesan, Ben Haney, Evan Rogerson, Zain Cheema.
+
+Start Time: 3:50pm
+Created a shared Google doc in order to complete the Software Requirements deliverable.
+Went over the reason for deducting points on deliverable #1.
+Discussed more about the user interface and how to implement it. Then decided to start with a simple terminal input from user and output.
+Adjusted document to fit the deliverable standards.
+Concluded the meeting after completing the SRS file.
+End Time: 4:22pm
+
